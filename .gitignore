@@ -1,0 +1,5 @@
+# Ignora tudo, exceto os arquivos do avaliador
+*
+!.gitignore
+!avaliar_lote.py
+!avaliador_ic.py
