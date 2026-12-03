@@ -119,24 +119,6 @@ As respostas do modelo ficam em `./cache_llm`, indexadas por modelo e prompt, en
 - **Fim do projeto:** `CORTE_PROJETO` define onde começam os planos de trabalho, que ficam fora da avaliação.
 - **Critérios, pesos e mínimos:** edite `CRITERIOS`, `PESO_COBERTURA`, `PESO_QUALIDADE` e `MAX_CHARS`.
 
-## Desempenho observado
-
-Validação com 40 projetos de um edital, comparando com um avaliador humano (mesma rubrica), usando `llama3.2:3b`:
-
-- Nota total média: 8,44 (IA) contra 8,81 (humano); erro médio absoluto de 0,97 ponto
-- Diferença de até 1,0 ponto em 65% dos projetos
-- Melhor concordância em Objetivos e Viabilidade; pior em Materiais e Métodos (IA mais generosa) e em Justificativa e Resultados Esperados (IA mais rigorosa)
-- Correlação baixa com o avaliador humano (Pearson 0,12; Spearman 0,26), em parte pelo efeito teto das notas altas
-- Cerca de 65% das evidências citadas foram localizadas no texto
-
-Recomenda-se usar o sistema como apoio e triagem, **sempre com revisão humana**.
-
-## Limitações
-
-- PDFs escaneados (imagem) precisam de OCR antes (por exemplo, `ocrmypdf`).
-- A extração por títulos depende do modelo de documento do edital.
-- Modelos pequenos (3B) têm dificuldade em julgar seções longas, como Materiais e Métodos.
-- A validação usou um único edital e um único avaliador humano.
 
 ## Privacidade
 
